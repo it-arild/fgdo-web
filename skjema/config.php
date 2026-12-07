@@ -15,8 +15,8 @@ return [
     // Uniweb SMTP (utgående e-post)
     'smtp' => [
         'server'      => 'mail.uniweb.no',   // <-- FYLL INN, f.eks. smtp.uniweb.no
-        'port'        => 465,                        // 465 = SSL, 587 = STARTTLS
-        'sikkerhet'   => 'ssl',                      // 'ssl' for port 465, 'tls' for port 587
+        'port'        => 587,                        // 465 = SSL, 587 = STARTTLS
+        'sikkerhet'   => 'tls',                      // 'ssl' for port 465, 'tls' for port 587
         'brukernavn'  => 'skjema@fgdo.no',       // hele e-postadressen
         'passord'     => '!Ferox331q2w3e',              // <-- FYLL INN
         'fra_adresse' => 'skjema@fgdo.no',       // må være en konto hos Uniweb
