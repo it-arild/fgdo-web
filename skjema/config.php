@@ -14,11 +14,11 @@ return [
 
     // Uniweb SMTP (utgående e-post)
     'smtp' => [
-        'server'      => 'mail.uniweb.no',   // <-- FYLL INN, f.eks. smtp.uniweb.no
+        'server'      => 'smtp-broadcasts.postmarkapp.com',   // <-- FYLL INN, f.eks. smtp.uniweb.no
         'port'        => 587,                        // 465 = SSL, 587 = STARTTLS
         'sikkerhet'   => 'tls',                      // 'ssl' for port 465, 'tls' for port 587
-        'brukernavn'  => 'skjema@fgdo.no',       // hele e-postadressen
-        'passord'     => '!Ferox331q2w3e',              // <-- FYLL INN
+        'brukernavn'  => 'ae6218c1-2914-4c7e-aeec-c3bb5de45c66',       // hele e-postadressen
+        'passord'     => 'ae6218c1-2914-4c7e-aeec-c3bb5de45c66',              // <-- FYLL INN
         'fra_adresse' => 'skjema@fgdo.no',       // må være en konto hos Uniweb
         'fra_navn'    => 'Interesseskjema',
     ],
