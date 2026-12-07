@@ -1,0 +1,53 @@
+INTERESSESKJEMA VIA UNIWEB – OPPSETT
+====================================
+
+Skjemaet på www.fgdo.no/nyttmedlem/ sender svarene til et lite PHP-skript
+som ligger hos Uniweb. Skriptet logger inn på Uniweb sin e-postserver og
+sender svarene til kanselliet@fgdo.no.
+
+Det som trengs hos Uniweb: et webhotell med PHP 7.4 eller nyere.
+
+
+1) FYLL INN config.php
+   - server    : utgående e-postserver (SMTP) hos Uniweb.
+                 Står i Uniweb-kontrollpanelet under e-post, eller i
+                 e-postprogrammet der kanselliet@fgdo.no er satt opp.
+   - port      : 465 (sikkerhet 'ssl') eller 587 (sikkerhet 'tls')
+   - passord   : passordet til kanselliet@fgdo.no
+                 (eller lag en egen konto, f.eks. skjema@fgdo.no, og bruk den
+                  som brukernavn og fra_adresse)
+
+2) LAST OPP til webhotellet hos Uniweb, i en mappe som heter skjema:
+     skjema/send.php
+     skjema/config.php
+     skjema/.htaccess      (hindrer at config.php kan åpnes i nettleseren)
+
+   Sjekk etterpå at https://<adressen>/skjema/config.php IKKE viser noe
+   (skal gi 403 Forbidden eller en tom side).
+
+3) SETT INN ADRESSEN i nyttmedlem/index.html
+   Bytt ut  https://ADRESSE-HOS-UNIWEB/skjema/send.php
+   med den virkelige adressen, f.eks. https://skjema.fgdo.no/skjema/send.php
+
+4) LAST OPP nyttmedlem/index.html til fgdo-web/nyttmedlem/ i Spaces
+   og tøm Cloudflare-cachen for /nyttmedlem/.
+
+5) TEST: Send skjemaet med deg selv som avsender og sjekk at e-posten
+   kommer fram i kanselliet@fgdo.no.
+
+
+Hvis noe går galt
+-----------------
+Besøkende ser en melding på skjemasiden:
+  feil=1  noe var ikke fylt ut riktig
+  feil=2  for mange innsendinger fra samme sted siste time (maks 5)
+  feil=3  e-posten kunne ikke sendes. Grunnen står i PHP-feilloggen hos
+          Uniweb, i en linje som starter med [fgdo-skjema].
+          Vanligste årsak: feil server, port eller passord i config.php.
+
+Sikkerhet
+---------
+- Bare skjemaer sendt fra www.fgdo.no / fgdo.no blir godtatt.
+- Et skjult felt stopper enkle spam-roboter.
+- Maks 5 innsendinger per IP-adresse per time.
+- Alle felt sjekkes og renses før de settes inn i e-posten.

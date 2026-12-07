@@ -42,6 +42,8 @@ header #menu-main{margin-bottom:-7px}
 .fgdo-skjema button:hover,.fgdo-skjema button:focus{background:#1f5f91}
 .fgdo-takk{display:none;max-width:640px;background:#eef6ec;border-left:4px solid #3c8c3c;padding:16px 20px;margin:0 0 40px;color:#333}
 .fgdo-takk.vis{display:block}
+.fgdo-feil{display:none;max-width:640px;background:#fbeaea;border-left:4px solid #c8202f;padding:16px 20px;margin:0 0 24px;color:#333}
+.fgdo-feil.vis{display:block}
 @media (max-width:560px){.fgdo-skjema,.fgdo-skjema .rad{grid-template-columns:1fr}}
 
 /* Bunntekst nederst i vinduet også på korte sider */
@@ -125,52 +127,57 @@ header #menu-main{margin-bottom:-7px}
 <h1 class="fgdo-h" style="font-size:26px;font-weight:400;font-family:'Antic Slab',serif">Interesseskjema</h1>
 <p>Ønsker du å vite mer om Den norske Druidorden, eller er du interessert i medlemskap? Fyll ut skjemaet, så tar Kanselliet kontakt med deg. Felt merket med * må fylles ut.</p>
 
+<div class="fgdo-feil" id="feil" role="alert"></div>
+
 <div class="fgdo-takk" id="takk" role="status">
   <strong>Takk for henvendelsen!</strong><br>
   Vi har mottatt skjemaet ditt, og Kanselliet tar kontakt så snart som mulig.
 </div>
 
-<form class="fgdo-skjema" id="skjema" action="https://formsubmit.co/it-arild&#64;fgdo.no" method="POST">
-  <input type="hidden" name="_subject" value="Nytt interesseskjema fra fgdo.no">
-  <input type="hidden" name="_template" value="table">
+<form class="fgdo-skjema" id="skjema" action="https://ADRESSE-HOS-UNIWEB/skjema/send.php" method="POST">
   <input type="hidden" name="_next" id="neste" value="">
   <input type="text" name="_honey" class="skjult" tabindex="-1" autocomplete="off" aria-hidden="true">
 
   <div class="full">
     <label for="navn">Navn *</label>
-    <input id="navn" name="Navn" type="text" autocomplete="name" required>
+    <input id="navn" name="navn" maxlength="120" type="text" autocomplete="name" required>
   </div>
   <div class="full">
     <label for="adresse">Adresse</label>
-    <input id="adresse" name="Adresse" type="text" autocomplete="street-address">
+    <input id="adresse" name="adresse" maxlength="200" type="text" autocomplete="street-address">
   </div>
   <div class="rad">
     <div>
       <label for="postnr">Postnr.</label>
-      <input id="postnr" name="Postnummer" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="postal-code" title="Fire siffer">
+      <input id="postnr" name="postnr" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="postal-code" title="Fire siffer">
     </div>
     <div>
       <label for="sted">Sted</label>
-      <input id="sted" name="Sted" type="text" autocomplete="address-level2">
+      <input id="sted" name="sted" maxlength="100" type="text" autocomplete="address-level2">
     </div>
   </div>
   <div class="full">
     <label for="telefon">Telefon *</label>
-    <input id="telefon" name="Telefon" type="tel" autocomplete="tel" required>
+    <input id="telefon" name="telefon" pattern="[0-9 +\(\)\-]{5,30}" title="Telefonnummer, minst 5 siffer" type="tel" autocomplete="tel" required>
   </div>
   <div class="full">
     <label for="epost">E-post <small>(valgfritt, så vi kan svare på e-post)</small></label>
-    <input id="epost" name="email" type="email" autocomplete="email">
+    <input id="epost" name="epost" maxlength="200" type="email" autocomplete="email">
   </div>
   <div class="full">
     <label for="kommentar">Kommentar</label>
-    <textarea id="kommentar" name="Kommentar"></textarea>
+    <textarea id="kommentar" name="kommentar" maxlength="5000"></textarea>
   </div>
   <button type="submit" class="full">Send</button>
 </form>
 <script>
-(function(){document.getElementById('skjema').action='https://formsubmit.co/'+['kanselliet','fgdo.no'].join(String.fromCharCode(64));var u=location.href.split('#')[0].split('?')[0];document.getElementById('neste').value=u+'?sendt=1';
-if(/[?&]sendt=1/.test(location.search)){document.getElementById('takk').classList.add('vis');document.getElementById('skjema').style.display='none';}})();
+(function(){
+var u=location.href.split('#')[0].split('?')[0],q=location.search;
+document.getElementById('neste').value=u;
+if(/[?&]sendt=1/.test(q)){document.getElementById('takk').classList.add('vis');document.getElementById('skjema').style.display='none';return;}
+var m=q.match(/[?&]feil=(\d)/);
+if(m){var t={'1':'Noe i skjemaet var ikke fylt ut riktig. Sjekk navn og telefon og prøv igjen.','2':'Det er sendt mange skjemaer fra denne tilkoblingen den siste timen. Prøv igjen senere, eller ring Kanselliet på 33 47 44 00.','3':'Skjemaet kunne ikke sendes akkurat nå. Prøv igjen senere, eller ring Kanselliet på 33 47 44 00.'};var f=document.getElementById('feil');f.textContent=t[m[1]]||t['3'];f.classList.add('vis');}
+})();
 </script>
 </div>
 </div></div>
