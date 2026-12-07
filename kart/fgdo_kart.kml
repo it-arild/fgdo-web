@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2"
+     xmlns:gx="http://www.google.com/kml/ext/2.2">
+	<Document xmlns="">
+	<Name>FGDO Losjer</Name>
+	<Style id="fgdo">
+		<IconStyle>
+			<Icon>
+			<href>http://maps.google.com/mapfiles/kml/pal2/icon10.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+		<Placemark>
+			<name>Ajertun</name>
+			<description><Table width="200"><tr><td>Aluvegen 72, 2319 Hamar
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/pastos/">Pastos</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/nemeton/">Nemeton</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>11.0564161,60.8098468</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Dronning Åstas gate 14</name>
+			<description><Table width="200"><tr><td>Dronning Åstas gate 14, 3511 Hønefoss
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/hringar/">Hringar</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.2511196,60.153131</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidegården</name>
+			<description><Table width="200"><tr><td>Fossen 9, 1530 Moss
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/kriton/">Kriton</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/ovatstjernen/">Ovatstjernen</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.669223964214325,59.43872382093707</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>2410 Hernes
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/taiga/">Taiga</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/silva/">Silva</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>11.67319,60.9518844</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Buøya, 4810 Eydehavn
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/cromlech/">Cromlech</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>8.890342712402346,58.503784625410965</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Elligers gate 21, 3264 Larvik
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/idris/">Idris</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/hedra/">Hedra</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.0137357,59.04744</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Festningsgata 56, 4614 Kristiansand
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/sanden/">Sanden</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/selago/">Selago</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>7.9931356,58.1495481</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Frøysland, 4500 Mandal
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/celyn/">Celyn</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>7.455757856369019,58.03714327712219</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Hotvedtveien 41, 3018 Drammen
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/bardstjernen/">Bardstjernen</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/avalon/">Avalon</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.1769814,59.750752</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Meierigate 8, 4340 Bryne
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/jadar/">Jadar</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/skjalgsson/">Skjalgsson</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>5.646656,58.7345917</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Parkveien 47 B, 0256 Oslo
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/merlins-stjerne/">Merlins-Stjerne</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/pythagoras/">Pythagoras</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/nordstjernen/">Nordstjernen</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.7231555,59.917585</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Prinsens gate 7, 3211 Sandefjord
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/cetus/">Losje Cetus</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/abaris/">Losje Abaris</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/allbota/">Losje Allbota</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/fraternitas/">Losje Fraternitas</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.2192261,59.1308753</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Hus Druida</name>
+			<description><Table width="200"><tr><td>Parabakka 3, 0108 Reykjavik
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/fjolnir/">Fjölnir</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/janus/">Janus</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/geysir/">Geysir</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>-21.84105634689331,64.10829027887206</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Storgata 183, 3915 Porsgrunn
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/malva/">Malva</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/myrica/">Myrica</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>9.6566974,59.1459092</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidgaarden</name>
+			<description><Table width="200"><tr><td>Bekkegt. 5, 3181 Horten
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/syvstjernen/">Syvstjernen</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/orion/">Orion</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.483481,59.4189771</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Druidenes Hus</name>
+			<description><Table width="200"><tr><td>Ulsmågvegen 35, 5224 Nesttun
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/mithras/">Mithras</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/corona/">Corona</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>5.37584781646729,60.3171463012695</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Fjære Grendehus</name>
+			<description><Table width="200"><tr><td>Laugevoldveien 20, 4878 Grimstad
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/terrapax/">Terrapax</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>8.59734439849854,58.3608093261719</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gimle</name>
+			<description><Table width="200"><tr><td>Kirkeveien 22, 3120 Nøtterøy
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/druidstjernen/">Druidstjernen</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/sagalund/">Sagalund</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/eken/">Eken</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/misteltein/">Misteltein</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.4148428,59.249543</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Losjegården</name>
+			<description><Table width="200"><tr><td>Kirkegata 9, 3616 Kongsberg
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/solvstjernen/">Sølvstjernen</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>9.6460566,59.6641313</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Losjehuset</name>
+			<description><Table width="200"><tr><td>Solliveien 42, 1664 Rolfsøy
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/druidborgen/">Druidborgen</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/custos/">Custos</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>11.0193577,59.2716345</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Eitrheimsveien 10, 5750 Odda
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/mizar/">Mizar</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>6.5456943,60.0692773</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Glengsgate 22 1706 Sarpsborg
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/ram/">Ram</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>11.1143588,59.2845863</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Kystadvegen 41, 7024 Trondheim
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/nidaros/">Nidaros</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.3381757,63.3916807</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Mathiesensgate 13, 2600 Lillehammer
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/elysium/">Elysium</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.4688848,61.1114786</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Severin Broens gate 31, 7500 Stjørdal
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/belenus/">Belenus</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.9029612,63.4780534</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Sørhaugsgt 219, 5525 Haugesund
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/yggdrasil/">Yggdrasil</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>5.2653622,59.4169138</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Øvre Torvgate 36, 2821 Gjøvik
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/cygnus/">Cygnus</a></li>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/phoenix/">Phoenix</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.6875551,60.7998681</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Nortun</name>
+			<description><Table width="200"><tr><td>Norneshaugane 2, 6859 Slinde
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/balder/">Balder</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>7.0988141,61.2297526</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Reykjanesbær</name>
+			<description><Table width="200"><tr><td>Flugvallarbraut 736, 0230 Reykjanesbær
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/gaia/">Gaia</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>-22.58073449134827,63.970923690116706</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Røykenveien 142 B</name>
+			<description><Table width="200"><tr><td>Røykenveien 142 B, 1386 Asker
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/fraxinus/">Fraxinus</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>10.4400058,59.818916</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Sandvin Ungdomshus</name>
+			<description><Table width="200"><tr><td>Sandvinvegen 14, 3802 Bø
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/rasalas/">Rasalas</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>9.0755602,59.420493</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Søilegaarden</name>
+			<description><Table width="200"><tr><td>Svenskegata 10 A, 1776 Halden
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/uxello/">Uxello</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>11.389442682266237,59.12389751655399</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Tunet</name>
+			<description><Table width="200"><tr><td>Jusetevegen 3, 5610 Øystese
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/malus/">Malus</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>6.2006326,60.3874905</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Ganddal Bydelshus</name>
+			<description><Table width="200"><tr><td>Olsokveien 1, 4322 Sandnes
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/tegula/">Tegula</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>5.7091721,58.8216019</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Odd Fellow</name>
+			<description><Table width="200"><tr><td>Tjodolvs gate1, 4010 Stavanger
+				<div style="margin-top:10px; margin-bottom:3px"><b>Hjemmehørende Losjer:</b></div>
+				<li style="margin-bottom:5px;"><a href="https://www.fgdo.no/grupper/plenydd/">Plenydd</a></li>
+				</td></tr></Table></description>
+			<styleUrl>#fgdo</styleUrl>
+			<Point>
+				<coordinates>5.72527170181274,58.9624938964844</coordinates>
+			</Point>
+		</Placemark>
+	</Document>
+</kml>

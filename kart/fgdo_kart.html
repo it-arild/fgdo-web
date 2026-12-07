@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FGDO Losjehus</title>
+  <style>
+    html, body, #map-canvas { height: 100%; margin: 0; padding: 0; }
+    #status { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 1;
+              background: #fff; padding: 6px 12px; border-radius: 4px; font: 14px sans-serif;
+              box-shadow: 0 1px 4px rgba(0,0,0,.3); }
+    .iw { font: 13px Arial, sans-serif; max-width: 240px; }
+    .iw h3 { margin: 0 0 4px; font-size: 14px; }
+    .iw li { list-style: disc; margin-left: 16px; }
+    .iw table { width: 100% !important; border-collapse: collapse; }   /* KML says width=200 – let it fit the popup */
+    .iw td { padding: 0; }
+    .iw-dir { display: inline-block; margin-top: 6px; padding: 4px 10px; border-radius: 4px;
+              background: #d7192d; color: #fff !important; text-decoration: none; font-weight: bold; }
+    .iw-dir:hover { background: #b0121f; }
+    /* Smaller close (X) button and header in the info window */
+    .gm-style .gm-style-iw-chr { height: 22px; }
+    .gm-style .gm-style-iw-ch { padding-top: 0; }
+    .gm-style .gm-style-iw-chr button.gm-ui-hover-effect { width: 22px !important; height: 22px !important; }
+    .gm-style .gm-style-iw-chr button.gm-ui-hover-effect > span { width: 14px !important; height: 14px !important; margin: 4px !important; }
+    .gm-style .gm-style-iw-chr button.gm-ui-hover-effect:focus { outline: none; }
+  </style>
+  <!--
+    Google removed KmlLayer from the Maps JavaScript API (v3.66).
+    This page reads fgdo_kart.kml itself and draws the markers.
+    Keep editing fgdo_kart.kml as before – the map picks up changes automatically.
+  -->
+  <script async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD6wOR-XEv43RaTDZNftrRpMTk1mh62NBg&loading=async&callback=initialize">
+  </script>
+  <script>
+    // Relative path: works on both fgdo.no and www.fgdo.no (no cross-site blocking)
+    var KML_URL = "/kart/fgdo_kart.kml";
+
+    async function initialize() {
+      const { Map, InfoWindow } = await google.maps.importLibrary("maps");
+      const { Marker } = await google.maps.importLibrary("marker");
+      const status = document.getElementById("status");
+
+      const map = new Map(document.getElementById("map-canvas"), {
+        zoom: 6,
+        center: { lat: 60.9, lng: 10 }
+      });
+      const info = new InfoWindow();
+
+      let xml;
+      try {
+        const res = await fetch(KML_URL + "?dummy=" + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const bytes = await res.arrayBuffer();
+        // The KML file is saved as Latin-1 (æøå) even though it says UTF-8, so decode it accordingly.
+        // If the file is later re-saved as real UTF-8, this falls back automatically.
+        let text = new TextDecoder("utf-8").decode(bytes);
+        if (text.includes("�")) text = new TextDecoder("windows-1252").decode(bytes);
+        xml = new DOMParser().parseFromString(text, "application/xml");
+        if (xml.getElementsByTagName("parsererror").length) throw new Error("ugyldig KML");
+      } catch (err) {
+        status.textContent = "Kunne ikke laste kartet: " + err.message;
+        return;
+      }
+
+      const all = (el, tag) => Array.from(el.getElementsByTagNameNS("*", tag));
+      const first = (el, tag) => (all(el, tag)[0]?.textContent || "").trim();
+
+      // FGDO marker: red pin with gold edge and a gold seven-pointed star (colours from the FGDO logo).
+      // Used for every lodge, regardless of the icon set in the KML file.
+      const fgdoSvg =
+        '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="40" viewBox="0 0 28 40">' +
+        '<path d="M14 39C14 39 1.5 23 1.5 13.5a12.5 12.5 0 0 1 25 0C26.5 23 14 39 14 39z" ' +
+        'fill="#d7192d" stroke="#e6b800" stroke-width="2"/>' +
+        '<path d="M14,5.6 L15.48,10.54 L20.25,8.61 L17.31,12.84 L21.8,15.38 L16.66,15.72 L17.47,20.81 ' +
+        'L14,17 L10.53,20.81 L11.34,15.72 L6.2,15.38 L10.69,12.84 L7.75,8.61 L12.52,10.54Z" ' +
+        'fill="#f5c400" stroke="#8a6d00" stroke-width="0.5"/></svg>';
+      const fgdoIcon = {
+        url: "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(fgdoSvg),
+        scaledSize: new google.maps.Size(28, 40),
+        anchor: new google.maps.Point(14, 39)          // tip of the pin points at the lodge
+      };
+
+      const bounds = new google.maps.LatLngBounds();
+      let count = 0;
+
+      all(xml, "Placemark").forEach(pm => {
+        const coords = first(pm, "coordinates");
+        if (!coords) return;
+        const [lng, lat] = coords.split(",").map(Number);
+        if (isNaN(lat) || isNaN(lng)) return;
+
+        const name = first(pm, "name");
+        const descEl = all(pm, "description")[0];
+        // Description holds raw HTML (table, links) – serialise it back to HTML
+        const descHtml = descEl
+          ? Array.from(descEl.childNodes).map(n =>
+              n.nodeType === 1 ? new XMLSerializer().serializeToString(n) : n.textContent).join("")
+          : "";
+        const marker = new Marker({ map, position: { lat, lng }, title: name, icon: fgdoIcon });
+        marker.addListener("click", () => {
+          const div = document.createElement("div");
+          div.className = "iw";
+          const h = document.createElement("h3");
+          h.textContent = name;
+          div.appendChild(h);
+          div.insertAdjacentHTML("beforeend", descHtml);
+          // The map sits in an iframe on fgdo.no/kart/ – open links in the main window
+          div.querySelectorAll("a").forEach(a => a.target = "_top");
+          // Directions to the lodge in Google Maps (new tab / Maps app on phones)
+          const dir = document.createElement("a");
+          dir.className = "iw-dir";
+          dir.href = "https://www.google.com/maps/dir/?api=1&destination=" + lat + "," + lng;
+          dir.target = "_blank";
+          dir.rel = "noopener";
+          dir.textContent = "Vis vei hit";
+          div.appendChild(dir);
+          info.setContent(div);
+          info.open({ map, anchor: marker });
+        });
+        // Zoom to the lodges in Norway; Iceland (west of 10°W) would make the map too small on phones
+        if (lng > -10) bounds.extend({ lat, lng });
+        count++;
+      });
+
+      // Zoom to show all lodges in Norway (new ones are included automatically)
+      if (!bounds.isEmpty()) map.fitBounds(bounds, 30);
+
+      status.remove();
+      console.log("Losjehus lastet:", count);
+    }
+    window.initialize = initialize;
+  </script>
+</head>
+<body>
+  <div id="status">Laster losjehus…</div>
+  <div id="map-canvas"></div>
+</body>
+</html>
